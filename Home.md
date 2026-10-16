@@ -1,7 +1,7 @@
-# HA Scenario Tests
+# HA Scenario Tests wiki
 
-Run bounded synthetic scenarios in the actual Home Assistant automation engine.
+This checked-in wiki is versioned with the software; publishing it to a GitHub wiki is a separate operation.
 
-[Repository, installation and limits](https://github.com/ha-homelab/ha-scenario-tests)
+Start with [installation](https://github.com/ha-homelab/ha-scenario-tests/blob/main/docs/install.md), then [scenario v1](https://github.com/ha-homelab/ha-scenario-tests/blob/main/docs/scenarios.md). Run the four files in `examples/`. Read [limits](https://github.com/ha-homelab/ha-scenario-tests/blob/main/docs/limits.md) before interpreting a passing report. A pass describes synthetic service dispatch by a real HA engine, never a physical device.
 
-A passing synthetic scenario does not establish physical hardware behavior.
+[Troubleshooting](https://github.com/ha-homelab/ha-scenario-tests/blob/main/docs/troubleshooting.md) · [Validation](https://github.com/ha-homelab/ha-scenario-tests/blob/main/docs/validation.md) · [Russian](https://github.com/ha-homelab/ha-scenario-tests/wiki/Home.ru)
